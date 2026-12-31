@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-vb-primary: #1B365D;
+  --color-vb-sidebar: #0F1F3D;
+  --color-vb-mid: #2B548E;
+  --color-vb-orange: #E85D1A;
+  --color-vb-amber: #F4A11A;
+  --color-vb-bg: #F5F7FA;
+  --color-vb-card: #FFFFFF;
+  --color-vb-border: #DCE3EE;
+  --color-vb-text: #0F172A;
+  --color-vb-muted: #526075;
+  --color-vb-success-bg: #EBF2FA;
+  --color-vb-danger-text: #C2410C;
+  --color-vb-danger-bg: #FFF1E8;
+  --color-vb-warn-text: #B45309;
+  --color-vb-warn-bg: #FEF6E6;
+  --color-vb-neutral-text: #64748B;
+  --color-vb-neutral-bg: #F1F5F9;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #F5F7FA;
+    color: #0F172A;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for wide payroll/attendance tables */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5D3CA;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9EB4A6;
+}

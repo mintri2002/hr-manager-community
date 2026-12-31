@@ -1,0 +1,41 @@
+appId: com.torisu.hrmanager.community
+productName: HR Manager Community
+afterPack: scripts/embed-win-icon.cjs
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - "!node_modules/**/*"
+includeSubNodeModules: false
+extraResources:
+  - from: node_modules/@fontsource/be-vietnam-pro/files
+    to: fonts/be-vietnam-pro/files
+    filter:
+      - be-vietnam-pro-vietnamese-*-normal.woff2
+      - be-vietnam-pro-latin-*-normal.woff2
+  - from: build/icon.png
+    to: brand/icon.png
+  - from: src/renderer/assets/app-logo-full.png
+    to: brand/app-logo-full.png
+win:
+  icon: build/icon.ico
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: HR Manager Community
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+portable:
+  artifactName: HR-Manager-Community-${version}-portable.exe
